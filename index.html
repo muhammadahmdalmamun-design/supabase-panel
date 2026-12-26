@@ -1,0 +1,114 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>আল-আমিন সুপাবেস প্যানেল</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e6b4e"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="claude:search" content="মোবাইলের জন্য বাংলা সুপাবেস প্যানেল। কাজ বেছে নিলে তিন ধাপে কমান্ড কপি করে সুপাবেসে চালানো যায়, না বুঝলে Claude-কে জিজ্ঞাসা করা যায়।">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f1;--card:#fff;--ink:#12261f;--mut:#5b7268;--line:#dbe5de;--g:#0e6b4e;--gs:#e2f2ea;--a:#f0b33c;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1512;--card:#14221d;--ink:#e9f3ee;--mut:#9ab5aa;--line:#26392f;--g:#1d9970;--gs:#173329;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1512;--card:#14221d;--ink:#e9f3ee;--mut:#9ab5aa;--line:#26392f;--g:#1d9970;--gs:#173329;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Hind Siliguri',sans-serif}main{max-width:540px;margin:auto;padding:14px 14px 96px}
+header{background:var(--g);color:#fff;border-radius:22px;padding:18px;border-bottom:5px solid var(--a)}header h1{margin:0;font-size:1.45rem}header p{margin:4px 0 0;opacity:.9}
+h2{font-size:1.05rem;margin:20px 0 8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{display:block;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;color:var(--ink);text-decoration:none;font:600 1rem/1.35 inherit;font-family:inherit}
+.tile i{display:block;font-style:normal;font-size:1.7rem;margin-bottom:6px}.tile small{display:block;font-weight:400;color:var(--mut);font-size:.85rem}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;border:0;background:none;color:var(--mut);font:600 .85rem 'Hind Siliguri',sans-serif;padding:6px;border-radius:14px}nav button b{display:block;font-size:1.3rem}nav button.on{background:var(--gs);color:var(--ink)}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:12px;margin-top:8px;background:var(--g);color:#fff;font:700 1rem 'Hind Siliguri',sans-serif;text-align:center;text-decoration:none}.soft{background:var(--gs);color:var(--ink)}
+input,textarea{width:100%;padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-top:8px}
+pre{white-space:pre-wrap;word-break:break-all;background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:10px;font-size:.8rem;user-select:all}
+#veil{position:fixed;inset:0;background:#0008;display:flex;align-items:flex-end;z-index:5}#sheet{background:var(--card);width:100%;max-width:540px;margin:auto auto 0;max-height:90%;overflow:auto;border-radius:24px 24px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px))}
+.step{display:flex;gap:10px;margin-top:14px}.step>b{flex:0 0 30px;height:30px;border-radius:50%;background:var(--a);color:#201500;text-align:center;line-height:30px}.step>div{flex:1;min-width:0}
+.ans{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:8px}.q{background:var(--gs);border-radius:16px;padding:10px 12px;margin-top:12px}
+#msg{position:fixed;left:14px;right:14px;bottom:90px;background:#10231d;color:#fff;border-radius:14px;padding:12px;text-align:center;z-index:9}
+.note{color:var(--mut);font-size:.9rem;margin:6px 0}
+header{background:radial-gradient(circle at 88% 18%,#f0b33c 0 26px,transparent 27px),radial-gradient(circle at 82% 14%,#0e6b4e 0 24px,transparent 25px),linear-gradient(135deg,#0b4f3a,#14906a 70%,#1aa9a0);border:0;padding:24px 18px;box-shadow:0 10px 24px #0e6b4e40}
+.tile{box-shadow:0 3px 10px #0000000f;transition:transform .12s}.tile:active{transform:scale(.96)}.tile i{width:46px;height:46px;line-height:46px;text-align:center;border-radius:14px;background:var(--gs)}
+#jobs .grid:nth-of-type(2) i{background:#f0b33c33}
+.hero{display:block;width:100%;margin-top:12px;border:0;border-radius:18px;padding:15px;text-align:left;background:linear-gradient(90deg,#f0b33c,#f7d27a);color:#2a1c00;font:700 1.1rem 'Hind Siliguri',sans-serif}
+.q{margin-left:40px;border-bottom-right-radius:4px;background:var(--g);color:#fff}.ans{margin-right:20px;border-bottom-left-radius:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 12px;font:inherit;font-size:.9rem}
+.warn{background:#fde7c2;color:#4a2a00;border-radius:10px;padding:8px;margin-top:8px;font-size:.9rem}
+</style></head><body><main>
+<section id="t0"><header><h1>আসসালামু আলাইকুম</h1><p>আজ কী করতে চান? একটিতে চাপ দিন।</p></header><button type="button" class="hero" id="hero">💬 আমাকে প্রশ্ন করুন, বুঝে বুঝে কাজ করুন</button><input id="find" placeholder="🔍 কোন কাজ খুঁজছেন?"><input id="tname" autocapitalize="off" placeholder="যেকোনো টেবিলের নাম (ইংরেজিতে)"><a class="btn soft" id="tgo" href="https://supabase.com/dashboard" target="_blank" rel="noopener">▶ টেবিলটি দেখুন</a><div id="jobs"></div></section>
+<section id="t1" hidden><h2>সুপাবেসের পাতা</h2><p class="note">চাপলেই সেই পাতা খুলবে।</p><div class="grid" id="pages"></div></section>
+<section id="t2" hidden><h2>প্রশ্নোত্তর</h2><details class="ans"><summary>📖 সহজ শব্দের মানে</summary>
+টেবিল: তথ্য রাখার খাতা।
+সারি: খাতার একটি লাইন, যেমন একটি অর্ডার।
+SQL Editor: ডাটাবেসকে কমান্ড লেখার জায়গা।
+Run: লেখা কমান্ডটি চালানো।
+select: শুধু দেখায়।
+update / delete: বদলায় বা মোছে, তাই সাবধান।
+তালা পরীক্ষায় false: সেই টেবিলে সারি-সুরক্ষা (RLS) বন্ধ।</details><p class="note">পাসওয়ার্ড, গোপন কী বা ক্রেতার তথ্য লিখবেন না, স্ক্রিনশটেও ঢেকে দিন।</p><div id="noai"><p class="note">ডাউনলোড করা ফাইলে উত্তর ভেতরে আসে না। নিচের যেকোনো একটি ব্যবহার করুন।</p><a class="btn" href="https://claude.ai/artifact/AFJmZ112V4YiemehKaHwvv" target="_blank" rel="noopener">💬 ভেতরে উত্তর পাওয়া প্যানেল খুলুন</a><textarea id="ask2" rows="3" placeholder="অথবা প্রশ্ন এখানে লিখুন"></textarea><a class="btn soft" id="toClaude" href="https://claude.ai/new" target="_blank" rel="noopener">প্রশ্ন কপি করে Claude খুলুন</a></div>
+<div id="ai" hidden><div class="chips" id="chips"></div><div id="chat"></div><textarea id="ask" rows="3" placeholder="কী বুঝতে পারছেন না?"></textarea><label id="shotRow" class="note">স্ক্রিনশট (ঐচ্ছিক) <input type="file" id="shot" accept="image/*"></label><button class="btn" id="send">প্রশ্ন পাঠান</button><button class="btn soft" id="fresh">নতুন আলাপ</button></div></section>
+<section id="t3" hidden><h2>আমার কমান্ড</h2><div id="mine" class="grid"></div><h2>নতুন যোগ করুন</h2><input id="nt" placeholder="কাজের নাম"><textarea id="nq" rows="3" placeholder="SQL লেখা অথবা https লিংক"></textarea><button class="btn" id="add">সেভ করুন</button><h2>প্রজেক্ট বদলালে</h2><input id="ref" autocapitalize="off" placeholder="প্রজেক্ট আইডি"><button class="btn soft" id="setref">আইডি সেভ করুন</button></section>
+<p class="note">ভার্সন ৯</p></main>
+<nav id="nav"></nav><div id="veil" hidden><div id="sheet"></div></div><div id="msg" hidden></div>
+<script>
+var REF='mobsmxyuilfmytyifymb';try{REF=localStorage.getItem('sbp_ref')||REF}catch(e){}
+var P='https://supabase.com/dashboard/project/'+REF;
+function $(i){return document.getElementById(i)}
+function el(t,txt,cls){var e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
+function add(p){for(var i=1;i<arguments.length;i++)p.appendChild(arguments[i]);return p}
+function say(t){var m=$('msg');m.textContent=t;m.hidden=false;clearTimeout(say.t);say.t=setTimeout(function(){m.hidden=true},4000)}
+function copy(q){var t=el('textarea',q);document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();say(ok?'✅ কপি হয়েছে':'কপি হয়নি। লেখাটি চেপে ধরে কপি করুন।');return ok}
+function link(text,url,cls){var a=el('a',text,cls);a.href=url;a.target='_blank';a.rel='noopener';return a}
+function sqlLink(q,text){var a=link(text||'▶ সুপাবেসে খুলুন',P+'/sql/new?content='+encodeURIComponent(q),'btn');a.onclick=function(){copy(q)};return a}
+function tile(icon,title,sub){var b=el('button',null,'tile');b.type='button';add(b,el('i',icon),el('span',title));if(sub)b.appendChild(el('small',sub));return b}
+function button(t,fn,cls){var b=el('button',t,'btn '+(cls||''));b.type='button';b.onclick=fn;return b}
+var tabs=[['🏠','কাজ'],['🧭','পাতা'],['💬','প্রশ্ন'],['⭐','আমার']];
+function go(n){tabs.forEach(function(x,i){$('t'+i).hidden=i!==n;$('nav').children[i].className=i===n?'on':''});scrollTo(0,0)}
+tabs.forEach(function(x,i){var b=el('button');add(b,el('b',x[0]),el('span',x[1]));b.onclick=function(){go(i)};$('nav').appendChild(b)});go(0);
+var askFn=null;
+function close(){$('veil').hidden=true}
+$('veil').onclick=function(e){if(e.target===this)close()};
+function open(j){
+  var s=$('sheet');s.textContent='';add(s,el('h2',j[0]+' '+j[1]),el('p',j[2],'note'));
+  var input=null,q=j[3];if(j[4]&&j[4][0]==='number'){input=el('input');input.inputMode='numeric';input.placeholder=j[4][1];s.appendChild(input)}
+  var go1=sqlLink(q,'▶ এক চাপে সুপাবেসে খুলুন');
+  if(input){go1.onclick=function(e){var v=input.value.trim();if(!/^\d+$/.test(v)){e.preventDefault();say('id নম্বরটি ইংরেজি অঙ্কে দিন।');return}var f=j[3].replace('?',v);go1.href=P+'/sql/new?content='+encodeURIComponent(f);copy(f)}}
+  s.appendChild(go1);
+  s.appendChild(el('p',j[4]&&j[4][0]==='password'?"সুপাবেসে 'চাবি' শব্দটি মুছে নিজের নতুন চাবি (কমপক্ষে ১০ অক্ষর) লিখুন, উদ্ধৃতি চিহ্ন রাখুন। তারপর Run চাপুন।":'সুপাবেসে কমান্ডটি বসানো থাকবে, শুধু Run চাপুন। ঘর খালি থাকলে চেপে ধরে Paste করুন।','note'));
+  if(!input)s.appendChild(el('pre',q));
+  if(askFn)s.appendChild(button('❓ বুঝিনি, বুঝিয়ে দিন',function(){close();go(2);askFn('"'+j[1]+'" কাজটি ধাপে ধাপে বুঝিয়ে দিন।')},'soft'));
+  s.appendChild(button('বন্ধ করুন',close,'soft'));$('veil').hidden=false;
+}
+[['প্রতিদিনের কাজ',[['📦','অর্ডার দেখুন','সাম্প্রতিক ১০০টি সারি।','select * from orders limit 100;'],['🛍️','পণ্য দেখুন','দোকানের পণ্যের তালিকা।','select * from products limit 100;'],['⭐','নতুন রিভিউ','অনুমোদনের অপেক্ষায় থাকা রিভিউ।','select id, product, name, phone, message from aa_reviews where not approved order by created_at desc;'],['✅','রিভিউ অনুমোদন','রিভিউয়ের id নম্বর দিন।','update aa_reviews set approved = true where id = ?;',['number','id নম্বর']]]],
+['আলাদা আলাদা তথ্য দেখুন',[['🚚','ব্যবসায়ী','merchants'],['🛵','কুরিয়ার','couriers'],['🎟️','কুপন','coupons'],['🌟','পণ্যের রিভিউ','reviews'],['🙋','ক্রেতার প্রশ্ন','questions'],['🎫','অভিযোগ টিকিট','tickets'],['🗨️','চ্যাট তালিকা','chat_threads'],['✉️','চ্যাট বার্তা','chat_msgs'],['🖼️','ব্যানার','banners'],['📢','নোটিশ','notices'],['💡','প্রশ্নোত্তর','faq'],['🔧','অ্যাপ সেটিং','app_settings'],['💰','টাকার হিসাব','ledger']].map(function(x){return [x[0],x[1],'','select * from '+x[2]+' limit 100;']}).concat([['🗂️','সব টেবিলের নাম','',"select table_name from information_schema.tables where table_schema = 'public' order by 1;"]])],
+['লগইন সমস্যা',[['🔐','চাবি বদলান','নতুন এডমিন চাবি বসান। চাবি শুধু সুপাবেসেই লিখবেন।',"select al_amin_set_admin('চাবি');",['password']],['⏱️','আটকে গেছেন?','ভুল চেষ্টার হিসাব মুছে আবার চেষ্টা করার সুযোগ দেয়।','delete from admin_attempts;']]],
+['ব্যাকআপ (ফল কপি করে রেখে দিন)',[['💾','অর্ডার ব্যাকআপ','','select json_agg(t) from orders t;'],['🗃️','পণ্য ব্যাকআপ','','select json_agg(t) from products t;']]],
+['দেখাশোনা',[['🧮','একনজরে হিসাব','','select (select count(*) from orders) as orders, (select count(*) from products) as products, (select count(*) from merchants) as merchants, (select count(*) from couriers) as couriers;'],['🛡️','তালা পরীক্ষা','',"select relname, relrowsecurity from pg_class where relnamespace = 'public'::regnamespace and relkind = 'r' order by 2, 1;"],['📊','কতটা ভরেছে','ডাটাবেসের আকার।','select pg_size_pretty(pg_database_size(current_database()));'],['🚪','সব লগআউট','সব যন্ত্রের এডমিন লগইন বন্ধ হবে।','delete from admin_sessions;']]]].forEach(function(g){
+  var box=el('div',null,'grid');add($('jobs'),el('h2',g[0]),box);g[1].forEach(function(j){var b;if(!j[4]&&/^select /.test(j[3])){b=link(null,P+'/sql/new?content='+encodeURIComponent(j[3]),'tile');add(b,el('i',j[0]),el('span',j[1]),el('small','▶ এক চাপে খুলবে'));b.onclick=function(){copy(j[3])}}else{b=tile(j[0],j[1]);b.onclick=function(){open(j)}}box.appendChild(b)})});
+[['🏠','প্রজেক্ট','অবস্থা দেখা',''],['📋','টেবিল','তথ্য দেখা ও বদল','/editor'],['⌨️','SQL Editor','কমান্ড চালানো','/sql/new'],['👥','ব্যবহারকারী','লগইন তালিকা','/auth/users'],['🖼️','ফাইল ও ছবি','জমা রাখা ফাইল','/storage/buckets'],['💾','ব্যাকআপ','তথ্য সংরক্ষণ','/database/backups/scheduled'],['🔑','API কি','গোপন রাখুন','/settings/api-keys'],['📜','লগ','সমস্যা খোঁজা','/logs/explorer'],['🛡️','নিরাপত্তা','সতর্কতা দেখা','/advisors/security'],['⚙️','সেটিং','প্রজেক্ট সেটিং','/settings/general'],['🧱','টেবিলের গঠন','কলাম ও ধরন','/database/tables'],['🧮','ফাংশন','ডাটাবেসের কাজ','/database/functions'],['⚡','ট্রিগার','স্বয়ংক্রিয় কাজ','/database/triggers'],['🧩','এক্সটেনশন','বাড়তি সুবিধা','/database/extensions'],['🔒','পলিসি','কে কী দেখবে','/database/policies'],['🚪','লগইন পদ্ধতি','ইমেইল, ফোন','/auth/providers'],['🔗','লগইন ঠিকানা','URL সেটিং','/auth/url-configuration'],['🚀','Edge Functions','সার্ভারের কোড','/functions'],['📡','রিয়েলটাইম','সরাসরি বার্তা','/realtime/inspector'],['🐢','গতি পরীক্ষা','ধীর হওয়ার কারণ','/advisors/performance'],['🔌','সংযোগ','অন্য সেবা যুক্ত','/integrations'],['📈','ব্যবহার','কোটা কত বাকি','https://supabase.com/dashboard/org/_/usage'],['👤','আমার অ্যাকাউন্ট','Supabase প্রোফাইল','https://supabase.com/dashboard/account/me']].forEach(function(x){var a=link(null,x[3].indexOf('http')?P+x[3]:x[3],'tile');add(a,el('i',x[0]),el('span',x[1]),el('small',x[2]));$('pages').appendChild(a)});
+$('find').oninput=function(){var v=this.value.trim().toLowerCase();Array.prototype.forEach.call($('jobs').querySelectorAll('.grid'),function(g){var n=0;Array.prototype.forEach.call(g.children,function(c){c.hidden=c.textContent.toLowerCase().indexOf(v)<0;if(!c.hidden)n++});g.hidden=!n;g.previousElementSibling.hidden=!n})};
+$('tgo').onclick=function(e){var t=$('tname').value.trim().toLowerCase();if(!/^[a-z_][a-z0-9_]*$/.test(t)||t==='admin_secret'){e.preventDefault();say('টেবিলের সঠিক নাম ইংরেজিতে দিন।');return}var q='select * from public.'+t+' limit 100;';this.href=P+'/sql/new?content='+encodeURIComponent(q);copy(q)};
+$('ref').value=REF;
+$('setref').onclick=function(){var v=$('ref').value.trim();if(!/^[a-z]{20}$/.test(v)){say('প্রজেক্ট আইডি ২০টি ছোট ইংরেজি অক্ষরের।');return}try{localStorage.setItem('sbp_ref',v);say('সেভ হয়েছে। পাতাটি বন্ধ করে আবার খুলুন।')}catch(e){say('সেভ করা গেল না।')}};
+var mem=[];try{mem=JSON.parse(localStorage.getItem('sbp_cmds'))||[]}catch(e){}
+function keep(){try{localStorage.setItem('sbp_cmds',JSON.stringify(mem))}catch(e){say('এই যন্ত্রে সেভ করা গেল না।')}}
+function paint(){$('mine').textContent='';mem.forEach(function(c,n){var b=tile('⭐',c[0]);b.onclick=function(){open(['⭐',c[0],'আপনার সেভ করা কমান্ড।',c[1]]);if(/^https:\/\//.test(c[1])){var s=$('sheet');s.textContent='';add(s,el('h2','⭐ '+c[0]),link('▶ লিংকটি খুলুন',c[1],'btn'),button('বন্ধ করুন',close,'soft'))}var d=button('মুছুন',function(){if(d.dataset.sure){mem.splice(n,1);keep();paint();close()}else{d.dataset.sure=1;d.textContent='নিশ্চিত? আবার চাপুন'}},'soft');$('sheet').appendChild(d)};$('mine').appendChild(b)})}
+$('add').onclick=function(){var t=$('nt').value.trim(),q=$('nq').value.trim();if(!t||!q){say('নাম ও কমান্ড দুটোই লিখুন।');return}mem.push([t,q]);keep();$('nt').value=$('nq').value='';paint()};paint();
+var SYS='তুমি সুপাবেস সহায়ক। ব্যবহারকারী বাংলাভাষী, ফোন থেকে কাজ করেন, প্রোগ্রামিং জানেন না। সহজ বাংলায় ছোট ধাপে উত্তর দাও। তিনি শিখতে চান: প্রতিটি ধাপ কেন করছেন এবং কমান্ডটি কী করে তা এক-দুই বাক্যে বুঝিয়ে দাও, শেষে দরকার হলে পরের ধাপ জিজ্ঞেস করো। শিরোনাম বা টেবিল ব্যবহার করবে না। টেবিল: orders, products, merchants, couriers, reviews, aa_reviews, admin_attempts, admin_sessions, app_settings। নতুন এডমিন চাবি: select al_amin_set_admin(\'চাবি\');। কলামের নাম অনুমান করবে না। তথ্য মোছে বা বদলায় এমন কমান্ডের আগে সতর্ক করবে। পাসওয়ার্ড বা গোপন কী চাইবে না। SQL দিলে ``` ঘেরা ব্লকে দেবে।';
+function show(box,text){box.textContent='';text.split('```').forEach(function(p,n){if(!p.trim())return;if(n%2){var code=p.replace(/^sql\s*/i,'').trim();box.appendChild(el('pre',code));if(/\b(delete|drop|truncate|update|alter|revoke)\b/i.test(code))box.appendChild(el('div','⚠️ এটি তথ্য বা ব্যবস্থা বদলায়। না বুঝে Run চাপবেন না।','warn'));box.appendChild(sqlLink(code))}else box.appendChild(el('div',p.replace(/\*\*/g,'').trim()))})}
+$('toClaude').onclick=function(){var v=$('ask2').value.trim();if(v)copy('সুপাবেস নিয়ে সহজ বাংলায় ধাপে ধাপে বুঝিয়ে দিন: '+v)};
+$('hero').onclick=function(){go(2)};
+(async function(){
+  var sample=window.claude&&claude.use?await claude.use('sample'):null;if(!sample)return;
+  $('ai').hidden=false;$('noai').hidden=true;var lim=null;try{lim=await sample.limits()}catch(e){}
+  if(!lim||!lim.images)$('shotRow').hidden=true;
+  var hist=[],busy=false;try{hist=JSON.parse(localStorage.getItem('sbp_chat'))||[]}catch(e){}
+  function draw(){$('chat').textContent='';hist.forEach(function(m){var b=el('div',null,m.role==='user'?'q':'ans');if(m.role==='user')b.textContent=m.content;else show(b,m.content);$('chat').appendChild(b)})}
+  draw();
+  $('fresh').onclick=function(){if(busy)return;hist=[];try{localStorage.removeItem('sbp_chat')}catch(e){}draw()};
+  ['সুপাবেস কী, সহজ করে বলুন','এডমিন চাবি কীভাবে বদলাব?','অর্ডার কোথায় দেখব?','লাল লেখা এলে কী করব?'].forEach(function(t){var b=el('button',t);b.type='button';b.onclick=function(){askFn(t)};$('chips').appendChild(b)});
+  askFn=async function(q){
+    if(busy){say('আগের উত্তরটি আসছে।');return}busy=true;$('send').disabled=true;
+    var box=el('div','ভাবছি…','ans'),qe=el('div',q,'q');add($('chat'),qe,box);qe.scrollIntoView({behavior:'smooth'});
+    var opts={cache:false,onText:function(x){box.textContent=x.text}},f=$('shot').files[0];if(f&&lim&&lim.images)opts.images=[f];
+    try{var r=await sample([{role:'user',content:SYS},{role:'assistant',content:'ঠিক আছে।'}].concat(hist.slice(-6),[{role:'user',content:q}]),opts);show(box,r.text);hist.push({role:'user',content:q},{role:'assistant',content:r.text});hist=hist.slice(-30);try{localStorage.setItem('sbp_chat',JSON.stringify(hist))}catch(e){}$('shot').value=''}
+    catch(e){box.textContent=e.code==='rate_limited'?'অনেক অনুরোধ হয়েছে। কিছুক্ষণ পরে চেষ্টা করুন।':'উত্তর আনা গেল না। আবার চেষ্টা করুন।'}
+    busy=false;$('send').disabled=false;
+  };
+  $('send').onclick=function(){var q=$('ask').value.trim();if(!q&&$('shot').files[0])q='স্ক্রিনশটটি দেখে বলুন কী করতে হবে।';if(!q){say('প্রশ্নটি লিখুন।');return}$('ask').value='';askFn(q)};
+})();
+</script><script>if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude)navigator.serviceWorker.register('sw.js').catch(function(){});</script></body></html>
